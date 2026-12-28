@@ -2,7 +2,7 @@
 path: ".gem_rbs_collection"
 gems:
 - name: bigdecimal
-  version: 4.1.3
+  version: 4.1.4
   source:
     type: rubygems
 - name: cgi-escape
@@ -82,7 +82,7 @@ gems:
   source:
     type: stdlib
 - name: rbs
-  version: 4.3.0
+  version: 4.4.0
   source:
     type: rubygems
 - name: rdoc
