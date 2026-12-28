@@ -9,8 +9,6 @@ module Skyward::ORM::Tables::Loaded
     descendants(root).select { |klass| klass.schema.table }.sort_by(&:to_s)
   end
 
-  private
-
   # @rbs klass: singleton(Skyward::ORM::Record)
   # @rbs return: Array[singleton(Skyward::ORM::Record)]
   def descendants(klass)
